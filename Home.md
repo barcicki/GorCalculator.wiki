@@ -1,0 +1,1 @@
+Welcome to the GorCalculator wiki!
